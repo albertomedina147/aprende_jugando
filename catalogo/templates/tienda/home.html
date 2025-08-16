@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- tienda/templates/tienda/home.html -->
+<h1>Bienvenido a Aprende Jugando</h1>
+<nav>
+    <a href="{% url 'catalogo' %}">Catálogo</a>
+    <a href="{% url 'acerca' %}">Acerca de</a>
+    <a href="{% url 'contacto' %}">Contacto</a>
+    <a href="{% url 'top10' %}">Top 10</a>
+    <a href="{% url 'carrito' %}">Carrito</a>
+    <a href="{% url 'perfil' %}">Perfil</a>
+</nav>
+
+</body>
+</html>
